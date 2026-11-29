@@ -6,7 +6,7 @@
 #   - Red Black tree
 #   - N-ary tree
 
-# Traversal on tree ( DFS, BFS )
+# Traversal on tree ( DFS {pre, in, out /order}, BFS )
 
 class Node:
     def __init__(self, val):
@@ -22,7 +22,6 @@ def insert(root, val): # O(logn)
         root.left = insert(root.left, val)
     elif val > root.val:
         root.right = insert(root.right, val)
-
     return root
 
 
@@ -42,6 +41,20 @@ def inorder(root): # O(n)
     print(root.val, end=" ")
     inorder(root.right)
 
+def preorder(root): # O(n)
+    if root is None:
+        return
+    print(root.val, end=" ")
+    preorder(root.left)
+    preorder(root.right)
+
+def postorder(root): # O(n)
+    if root is None:
+        return
+    postorder(root.left)
+    postorder(root.right)
+    print(root.val, end=" ")
+
 def checkBST(root): # Range Check O(n)
     def validate(node, min_val, max_val):
         if node is None:
@@ -56,8 +69,14 @@ root = None
 for val in [10,5,15,3,7]:
     root = insert(root,val) 
 
-print("InOrder Traversing: ")
+print("InOrder Traversing: ", end="")
 inorder(root)
+
+print("\nPreOrder Traversing: ", end="")
+preorder(root)
+
+print("\nPostOrder Traversing: ", end="")
+postorder(root)
 
 print("\nSearch 10 is in tree: ", search(root, 10))
 print("Search 2 is in tree: ", search(root, 2))
