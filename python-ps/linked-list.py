@@ -1,5 +1,10 @@
-# Array good at access elements 
 # Linked List good at instert and delete elements, But used more Memery
+# Types: SLL, DLL, CSLL, CDLL
+# Access O(n), Insert/Delete O(1)
+# Used:
+#   - Stack
+#   - Queue
+#   - Dynamic insertion/deletion
 
 class Node:
     def __init__(self, data):

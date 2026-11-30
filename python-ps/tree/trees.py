@@ -2,9 +2,14 @@
 #   - General tree
 #   - Binary tree
 #   - Binary Search tree
+#   - Complete BT
+#   - Balanced BT
+#   - Skewed BT
 #   - AVL tree
 #   - Red Black tree
 #   - N-ary tree
+#   - Heap ( Min/Max at Root )
+#   - Trie ( Prefix-based )
 
 # Traversal on tree ( DFS {pre, in, out /order}, BFS )
 

@@ -10,6 +10,7 @@ class Stack:
 
 # Stack can Be ( Array/List, Linkedlist ) 
 # DFS > Stack > LIFO
+# Types: Simple, Min, Monotonic, Call Stack
 
 # push(), pop(), peek(), isEmpty(), size
 # Complexity Time O(1), Space O(n)

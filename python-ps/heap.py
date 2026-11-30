@@ -1,5 +1,15 @@
+# Heapq is used to apply Min heap we can use negative to apply Max heap
+
+# Applications of Heap ( Complete Binary Tree )
+#   1.Priority Queue, Heapsort
+#   2.Top K، Kth Largest
+#   3.Graph algorithm (Prim's, Dijkstra's, and A* search)
+#   4.Resource allocation
+#   5.Job scheduling ...
+
+
+
 from heapq import heapify, heappush, heappop
-# heapq is used to apply Min heap we can use negative to apply Max heap
 
 heap = []
 heapify(heap) 
@@ -22,13 +32,6 @@ print("The heap elements : ")
 for i in heap:
     print(i, end = ' ')
 
-# Applications of Heap
-
-# 1.Priority Queue 
-# 2.Heapsort
-# 3.Graph algorithm (Prim's, Dijkstra's, and A* search)
-# 4.Resource allocation
-# 5.Job scheduling ...
 
 # from queue import PriorityQueue 
 # q = PriorityQueue() 

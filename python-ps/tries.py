@@ -1,4 +1,8 @@
 # Tries > ( Prefix Tree )
+# Used:
+#   - Autocomplete
+#   - Dictionary
+#   - Prefix Search
 
 class TrieNode:
     def __init__(self):

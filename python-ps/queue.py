@@ -8,8 +8,11 @@ class Queue:
         self.front = None
         self.rear = None
 
-    # Time Complixty O(1) enqueue(), dequeue(), peek(), isEmpty() due to to enqueue in the rear and dequeue in the front only one step
-    # Space O(n)
+    # Queue can Be ( Simple, Circulur, Priority, Deque ) 
+    # BFS > Queue > FIFO
+
+    # enqueue(), dequeue(), peek(), isEmpty() due to to enqueue in the rear and dequeue in the front only one step
+    # Time Complixty O(1), Space O(n)
 
     # Used OF Queue
     #   * BFS
@@ -19,9 +22,6 @@ class Queue:
     #   * Producer/Consumer
     #   * Backtacking
     #   * Expression Evalution
-
-    # Queue can Be ( Simple, Circulur, Priority, Deque ) 
-    # BFS > Queue > FIFO
 
     def enqueue(self, node):
         if  self.isEmpty():

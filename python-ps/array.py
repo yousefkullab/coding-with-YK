@@ -1,3 +1,10 @@
+# Array ( 1D, 2D, Multidimensional, Dynamic, Static, Sorted, Circular)
+# Access O(1), Search O(n), Insert/Delete O(n)
+# Used:  
+#   - Access with index
+#   - Two Pointiers
+#   - Sliding Window  
+
 def find_max(numbers): # Time O(n) , Space O(1)
     max_num = numbers[0]
     for number in numbers:
