@@ -12,7 +12,7 @@ class Stack:
 # DFS > Stack > LIFO
 # Types: Simple, Min, Monotonic, Call Stack
 
-# push(), pop(), peek(), isEmpty(), size
+# push() at top, pop() from top, peek(), isEmpty(), size
 # Complexity Time O(1), Space O(n)
 
 # Used 

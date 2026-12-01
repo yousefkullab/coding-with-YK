@@ -1,10 +1,10 @@
 # DFS — Depth First Search ( Go Deep First )
-# Apply with Stack/Recursion 
+# Apply with Stack (Iterative) or Recursion ( Call Stack ) 
 # Used Path Sum, Tree Depth
 # Time O(n)
 # Space O(h), h: lenght of tree
 
-# def dfs(root):
+# def dfs(root): # Call Stack
 #     if root is None:
 #         return
 
@@ -13,7 +13,7 @@
 #     dfs(root.left)
 #     dfs(root.right)
 
-def dfs(root):
+def dfs(root): # Stack (Iterative)
     if root is None:
         return
 

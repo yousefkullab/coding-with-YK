@@ -11,7 +11,7 @@ class Queue:
     # Queue can Be ( Simple, Circulur, Priority, Deque ) 
     # BFS > Queue > FIFO
 
-    # enqueue(), dequeue(), peek(), isEmpty() due to to enqueue in the rear and dequeue in the front only one step
+    # enqueue() at rear, dequeue() from front, peek(), isEmpty() 
     # Time Complixty O(1), Space O(n)
 
     # Used OF Queue
