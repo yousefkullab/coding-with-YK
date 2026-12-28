@@ -1,0 +1,6 @@
+/* Importing other CSS files */
+@import './utilities/typography.css';
+@import './utilities/layout.css';
+@import './components/header.css';
+@import './components/footer.css';
+
