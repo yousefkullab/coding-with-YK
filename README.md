@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Landing Page
 
 This is a landing page website built using HTML, CSS, and JavaScript. It demonstrates how to manipulate the DOM (Document Object Model) using JavaScript to create a dynamic and interactive webpage.
@@ -34,7 +34,5 @@ The website is compatible with modern web browsers such as Chrome, Firefox, and 
 ## License
 
 © Yousef Kullab
-=======
-# Coding With YK
->>>>>>> origin/main
+
 
