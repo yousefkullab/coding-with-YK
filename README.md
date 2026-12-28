@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Weather Journal App
 This project requires you to create an asynchronous web app that uses Web API and user data to dynamically update the UI for a Weather-Journal App.
 
@@ -41,5 +41,3 @@ To use the [OpenWeatherMap API](https://openweathermap.org/api), you need to sig
 © Yousef Kullab
 =======
 # Coding With YK
-
->>>>>>> origin/main
