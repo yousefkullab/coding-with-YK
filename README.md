@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Personal Blog
 
 This is a personal blog project that showcases articles and posts on various topics. It includes a responsive design and several CSS components for the header, footer, subscription form, and content layout. The project utilizes HTML and CSS to create an appealing and user-friendly blog interface.
@@ -36,7 +35,3 @@ Feel free to explore and modify the code to suit your needs. Happy blogging!
 ## License
 
 © Yousef Kullab
-=======
-# Coding With YK
-
->>>>>>> origin/main
